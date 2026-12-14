@@ -1,146 +1,395 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ManaPlay Arena | Desi eSports &amp; Gaming Hub</title>
-  <!-- Favicon: the logo (images/logo.svg) -->
-  <link rel="icon" href="images/logo.jpg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ManaPlay Arena | Desi eSports & Gaming Hub</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Gaming Controller Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E🎮%3C/text%3E%3C/svg%3E">
 </head>
+
 <body>
-  <!-- 1. HEADER & NAVIGATION -->
-  <header class="site-header">
-    <a class="brand" href="#top"><img src="image/logo.jpg" alt="ManaPlay Arena logo" width="45" height="40"><span>ManaPlay Arena</span></a>
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#how-it-works">How it works</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <button id="themeBtn" type="button">☀ Light</button>
-  </header>
 
-  <main id="top">
-    <!-- 2. HERO -->
-    <section class="hero">
-      <div class="hero-text">
-        <h1>Level Up Your Game</h1>
-        <p class="tagline">Desi eSports, Gaming Lounge &amp; Custom Rig Hub</p>
-        <p>Pro RTX PCs, PS5 lounges and campus tournaments at student-friendly prices.</p>
-        <p id="tournamentStatus" class="status-banner">🔴 LIVE: Valorant Campus Cup, Round 2 in progress</p>
-        <div class="hero-actions">
-          <a class="btn" href="#pricing">Explore Passes</a>
-          <button class="btn btn-ghost" id="welcomeBtn" type="button">Squad Welcome</button>
-          <button class="btn btn-ghost" id="statusBtn" type="button">Check Next Tournament</button>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <!-- 3D cube: pure CSS transforms, spins forever -->
-        <div class="scene"><div class="cube">
-          <div class="face f1">PC</div><div class="face f2">PS5</div><div class="face f3">VR</div>
-          <div class="face f4">GG</div><div class="face f5">RGB</div><div class="face f6">WIN</div>
-        </div></div>
-        <!-- local path: images/hero-setup.jpg -->
-        <img class="hero-img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="RGB gaming setup with a monitor and keyboard in a dark room">
-      </div>
-    </section>
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
 
-    <!-- 3. ABOUT -->
-    <section id="about" class="section">
-      <h2>Our Story</h2>
-      <p>ManaPlay Arena started in a hostel room where six friends shared one old PC. We wanted pro-level rigs, affordable console rentals and organised campus eSports to be open to every student, not just those with expensive setups.</p>
-      <ul class="reasons">
-        <li>Pro RTX rigs at student prices</li>
-        <li>Console and VR rentals you can take home</li>
-        <li>Real tournaments with prizes, run on campus</li>
-      </ul>
-    </section>
+            <h2>ManaPlay Arena</h2>
 
-    <!-- 4. SERVICES (CSS Grid) -->
-    <section id="services" class="section">
-      <h2>Services</h2>
-      <div class="grid">
-        <article class="card"><!-- images/pc-pass.jpg --><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=600&q=70" alt="High-end RTX gaming PC with RGB lights"><h3>Pro RTX PC Gaming Pass</h3><p>High-FPS rigs with 240Hz monitors.</p><strong>₹99/hr</strong></article>
-        <article class="card"><!-- images/ps5.jpg --><img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=600&q=70" alt="PS5 controller on a lounge table"><h3>PS5 4K Couch Co-op Lounge</h3><p>Sofa seating and a big 4K screen for friends.</p><strong>₹149/hr</strong></article>
-        <article class="card"><!-- images/tournament.jpg --><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=600&q=70" alt="Players competing at an eSports tournament"><h3>Campus eSports Tournament Entry</h3><p>Bracketed matches with live casting.</p><strong>₹199/team</strong></article>
-        <article class="card"><!-- images/pc-build.jpg --><img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=70" alt="Custom PC build with open case and components"><h3>Custom Budget Gaming PC Build</h3><p>We pick parts within your budget and assemble.</p><strong>₹499 service fee</strong></article>
-        <article class="card"><!-- images/vr.jpg --><img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=600&q=70" alt="Person wearing a VR headset"><h3>Weekend PS5 &amp; VR Home Rental</h3><p>Console plus headset, delivered Friday.</p><strong>₹799/day</strong></article>
-        <article class="card"><!-- images/retro.jpg --><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=70" alt="Retro game controller and arcade lights"><h3>Desi Retro &amp; Board Game Night</h3><p>Ludo, carrom, chess and retro consoles.</p><strong>₹120/pass</strong></article>
-      </div>
-    </section>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <!-- 5. GALLERY -->
-    <section id="gallery" class="section">
-      <h2>Featured Work</h2>
-      <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=600&q=70" alt="Gaming PC with RGB fans glowing purple">
-        <img src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&w=600&q=70" alt="Console controller resting on a desk">
-        <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=600&q=70" alt="Crowd watching an eSports tournament on stage">
-        <img src="https://images.unsplash.com/photo-1626387346567-68d0b2e4d9d3?auto=format&fit=crop&w=600&q=70" alt="VR headset on a table">
-        <img src="https://images.unsplash.com/photo-1624705002806-5d72df19c3ad?auto=format&fit=crop&w=600&q=70" alt="Custom water-cooled PC build">
-        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=600&q=70" alt="Gaming lounge with several screens and chairs">
-      </div>
-    </section>
+            <button id="themeToggle">Light / Dark</button>
 
-    <!-- 6. HOW IT WORKS (Flexbox steps) -->
-    <section id="how-it-works" class="section">
-      <h2>How It Works</h2>
-      <ol class="steps">
-        <li><span class="num">1</span><h3>Choose Your Game or Rig</h3><p>Pick a pass, console or tournament.</p></li>
-        <li><span class="num">2</span><h3>Book Online or Walk In</h3><p>Reserve a slot or just show up.</p></li>
-        <li><span class="num">3</span><h3>Play, Compete &amp; Win</h3><p>Game on and climb the leaderboard.</p></li>
-      </ol>
-    </section>
+        </nav>
+    </header>
 
-    <!-- 7. PRICING -->
-    <section id="pricing" class="section">
-      <h2>Pricing &amp; Packages</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Package</th><th>Includes</th><th>Price</th></tr></thead>
-          <tbody>
-            <tr><td>Solo Casual Pass</td><td>1 hour on any PC or console</td><td>₹99</td></tr>
-            <tr><td>Squad Night Pack</td><td>4 hours for 4 players</td><td>₹899</td></tr>
-            <tr><td>Weekend Pro Pass</td><td>2-day unlimited play</td><td>₹1,499</td></tr>
-            <tr><td>Campus Tournament Squad Bundle</td><td>Team entry plus practice hours</td><td>₹999</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
 
-    <!-- 8. CONTACT -->
-    <section id="contact" class="section contact">
-      <div>
-        <h2>Contact &amp; Enquiry</h2>
-        <p>📍 ManaPlay Arena, Near Main Gate, Guntur<br>📞 +91 90000 00000<br>✉ play@manaplay.example</p>
-        <p><a href="https://discord.com/" target="_blank" rel="noopener">Discord</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></p>
-      </div>
-      <form id="enquiryForm" novalidate>
-        <label for="fullName">Full Name</label>
-        <input id="fullName" type="text">
-        <label for="email">Email</label>
-        <input id="email" type="email">
-        <label for="message">Message</label>
-        <textarea id="message" rows="4"></textarea>
-        <button class="btn" type="submit">Book My Slot</button>
-        <p id="formMsg" role="status"></p>
-      </form>
-    </section>
-  </main>
+    <main>
 
-  <!-- 9. FOOTER -->
-  <footer class="site-footer">
-    <p><strong>ManaPlay Arena</strong> · Level up your game.</p>
-    <p><a href="#about">About</a> · <a href="#services">Services</a> · <a href="#contact">Contact</a></p>
-    <p>&copy; <span id="year">2026</span> ManaPlay Arena. All rights reserved.</p>
-  </footer>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div>
+                <h1>Welcome to ManaPlay Arena</h1>
+
+                <h2>Level Up Your Game — Desi eSports,
+                    Gaming Lounge & Custom Rig Hub</h2>
+
+                <p>
+                    Enjoy PC gaming, PlayStation gaming,
+                    eSports tournaments and custom gaming PCs
+                    at affordable prices.
+                </p>
+
+                <a href="#pricing" class="btn">Explore Passes</a>
+
+                <br><br>
+
+                <button id="welcomeBtn">Squad Welcome</button>
+
+                <div class="status">
+                    <h3>Live Tournament Status</h3>
+
+                    <p id="tournamentStatus">
+                        BGMI Campus Championship registration is open!
+                    </p>
+
+                    <button id="tournamentBtn">
+                        Check Next Tournament
+                    </button>
+                </div>
+            </div>
+
+            <div>
+                <!-- Local image: images/hero.jpg -->
+                <img
+                    src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=900"
+                    alt="Gaming setup">
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="section">
+
+            <h2>About Us</h2>
+
+            <p>
+                ManaPlay Arena is a gaming startup created to
+                provide affordable gaming experiences to students
+                and gaming enthusiasts.
+            </p>
+
+            <p>
+                Our aim is to make professional gaming PCs,
+                affordable console rentals and organized campus
+                eSports tournaments accessible to everyone.
+            </p>
+
+            <h3>Why Gamers Love Us</h3>
+
+            <ul>
+                <li>Affordable gaming services.</li>
+                <li>High-performance gaming computers.</li>
+                <li>Exciting campus gaming tournaments.</li>
+            </ul>
+
+        </section>
+
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+
+            <h2>Our Services</h2>
+
+            <div class="services">
+
+                <article class="card">
+                    <!-- Local image: images/pc.jpg -->
+                    <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600"
+                    alt="Gaming PC">
+
+                    <h3>Pro RTX PC Gaming Pass</h3>
+                    <p>Experience high-performance PC gaming.</p>
+                    <strong>₹99/hr</strong>
+                </article>
+
+
+                <article class="card">
+                    <!-- Local image: images/ps5.jpg -->
+                    <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600"
+                    alt="PlayStation gaming">
+
+                    <h3>PS5 4K Couch Co-op Lounge</h3>
+                    <p>Enjoy console gaming with your friends.</p>
+                    <strong>₹149/hr</strong>
+                </article>
+
+
+                <article class="card">
+                    <!-- Local image: images/tournament.jpg -->
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+                    alt="Esports tournament">
+
+                    <h3>Campus eSports Tournament Entry</h3>
+                    <p>Participate in exciting gaming competitions.</p>
+                    <strong>₹199/team</strong>
+                </article>
+
+
+                <article class="card">
+                    <!-- Local image: images/custom-pc.jpg -->
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600"
+                    alt="Custom gaming PC">
+
+                    <h3>Custom Budget Gaming PC Build</h3>
+                    <p>Build your own gaming computer.</p>
+                    <strong>₹499 service fee</strong>
+                </article>
+
+
+                <article class="card">
+                    <!-- Local image: images/vr.jpg -->
+                    <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=600"
+                    alt="Virtual reality headset">
+
+                    <h3>Weekend PS5 & VR Home Rental</h3>
+                    <p>Enjoy gaming at your home.</p>
+                    <strong>₹799/day</strong>
+                </article>
+
+
+                <article class="card">
+                    <!-- Local image: images/retro.jpg -->
+                    <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600"
+                    alt="Retro gaming">
+
+                    <h3>Desi Retro & Board Game Night</h3>
+                    <p>Enjoy retro and traditional games.</p>
+                    <strong>₹120/pass</strong>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+
+            <h2>Our Gallery</h2>
+
+            <div class="gallery">
+
+                <!-- Local image: images/gallery1.jpg -->
+                <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600"
+                alt="RGB gaming computer">
+
+                <!-- Local image: images/gallery2.jpg -->
+                <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600"
+                alt="Gaming controller">
+
+                <!-- Local image: images/gallery3.jpg -->
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+                alt="Esports tournament">
+
+                <!-- Local image: images/gallery4.jpg -->
+                <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=600"
+                alt="VR gaming headset">
+
+                <!-- Local image: images/gallery5.jpg -->
+                <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600"
+                alt="Custom PC build">
+
+                <!-- Local image: images/gallery6.jpg -->
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=600"
+                alt="Gaming lounge">
+
+            </div>
+
+        </section>
+
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="section">
+
+            <h2>How It Works</h2>
+
+            <div class="steps">
+
+                <article>
+                    <h3>1. Choose Your Game or Rig</h3>
+                    <p>Select your favourite game or gaming setup.</p>
+                </article>
+
+                <article>
+                    <h3>2. Book Online or Walk In</h3>
+                    <p>Book your gaming session or visit our lounge.</p>
+                </article>
+
+                <article>
+                    <h3>3. Play, Compete & Win</h3>
+                    <p>Enjoy gaming and compete with your friends.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="section">
+
+            <h2>Our Pricing Packages</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Package</th>
+                            <th>Duration</th>
+                            <th>Players</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Solo Casual Pass</td>
+                            <td>1 Hour</td>
+                            <td>1 Player</td>
+                            <td>₹99</td>
+                        </tr>
+
+                        <tr>
+                            <td>Squad Night Pack</td>
+                            <td>4 Hours</td>
+                            <td>4 Players</td>
+                            <td>₹499</td>
+                        </tr>
+
+                        <tr>
+                            <td>Weekend Pro Pass</td>
+                            <td>2 Days Unlimited</td>
+                            <td>1 Player</td>
+                            <td>₹999</td>
+                        </tr>
+
+                        <tr>
+                            <td>Campus Tournament Squad Bundle</td>
+                            <td>Event Duration</td>
+                            <td>4 Players</td>
+                            <td>₹699</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+
+            <h2>Contact Us</h2>
+
+            <div class="contact">
+
+                <div>
+                    <h3>Get In Touch</h3>
+
+                    <p>Location: Vijayawada, Andhra Pradesh, India</p>
+                    <p>Phone: +91 98765 43210 (Demo)</p>
+                    <p>Email: hello@manaplayarena.example</p>
+
+                    <p>
+                        Discord:
+                        <a href="https://discord.com/">Visit Discord</a>
+                    </p>
+
+                    <p>
+                        Instagram:
+                        <a href="https://instagram.com/">Visit Instagram</a>
+                    </p>
+                </div>
+
+
+                <!-- Enquiry Form -->
+                <form id="enquiryForm">
+
+                    <h3>Book Your Gaming Slot</h3>
+
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName"
+                    placeholder="Enter your name">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email"
+                    placeholder="Enter your email">
+
+                    <label for="message">Message</label>
+                    <textarea id="message"
+                    placeholder="Enter your message"></textarea>
+
+                    <button type="submit">Submit</button>
+
+                    <p id="formMessage"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>ManaPlay Arena</h2>
+
+        <p>Level Up Your Game — Desi eSports,
+        Gaming Lounge & Custom Rig Hub</p>
+
+        <p>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#services">Services</a> |
+            <a href="#contact">Contact</a>
+        </p>
+
+        <p>
+            Copyright &copy; <span id="currentYear"></span>
+            ManaPlay Arena. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript File -->
+    <script src="js/script.js"></script>
+
 </body>
 </html>

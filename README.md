@@ -1,41 +1,105 @@
 # ManaPlay Arena
 
-**Student Name:** Bhaswanth
-**Student ID:** N230050
-**Startup:** ManaPlay Arena — Level Up Your Game — Desi eSports, Gaming Lounge & Custom Rig Hub
+### Level Up Your Game — Desi eSports, Gaming Lounge & Custom Rig Hub
+
+## Student Details
+
+- Student Name: Bhaswanth
+- Student ID: N230050
+- Project Name: ManaPlay Arena
+- Lab: Web Technologies Lab
+- Task: Task 2
 
 ## Project Description
-A responsive single-page website for a Desi gaming startup offering pro PC gaming, PS5 lounges, campus eSports tournaments, custom PC builds and console/VR rentals. It has 3D tilt cards and a spinning CSS cube.
 
-**Target audience:** college students, casual and competitive gamers, and campus eSports teams.
+ManaPlay Arena is a simple gaming website developed using HTML,
+CSS and JavaScript.
 
-## Colour Palette
-| Role | Colour | Hex |
-|---|---|---|
-| Primary | Electric Cyber Purple | #7C3AED |
-| Accent | Neon Emerald Green | #10B981 |
-| Background | Midnight Gaming Dark | #0F172A |
-| Card surface | Slate | #1E293B |
-| Text | Off-white | #F8FAFC |
+It provides information about gaming PCs, PlayStation rentals,
+eSports tournaments, custom PC building and gaming events.
+
+The website is designed for students, gamers and gaming enthusiasts.
+
+## Target Audience
+
+- College students
+- Gaming enthusiasts
+- eSports players
+- Gaming communities
+
+## Color Palette
+
+| Color | Hex Code |
+|---|---|
+| Blue | #2563EB |
+| Black | #333333 |
+| White | #FFFFFF |
+| Light Grey | #F3F4F6 |
+| Green | #10B981 |
 
 ## Typography
-- Headings: Rajdhani
-- Body: Poppins
+
+Font Family: Arial
 
 ## Services
-1. Pro RTX PC Gaming Pass (₹99/hr)
-2. PS5 4K Couch Co-op Lounge (₹149/hr)
-3. Campus eSports Tournament Entry (₹199/team)
-4. Custom Budget Gaming PC Build (₹499 service fee)
-5. Weekend PS5 & VR Home Rental (₹799/day)
-6. Desi Retro & Board Game Night (₹120/pass)
+
+1. Pro RTX PC Gaming Pass - ₹99/hr
+2. PS5 4K Couch Co-op Lounge - ₹149/hr
+3. Campus eSports Tournament Entry - ₹199/team
+4. Custom Budget Gaming PC Build - ₹499 service fee
+5. Weekend PS5 & VR Home Rental - ₹799/day
+6. Desi Retro & Board Game Night - ₹120/pass
 
 ## Technologies Used
-HTML5, CSS3 (Flexbox, Grid, 3D transforms, media queries), JavaScript, Git, GitHub Pages
+
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+- GitHub Pages
+
+## Project Structure
+
+ManaPlay-Arena/
+
+- index.html
+- README.md
+- css/style.css
+- js/script.js
+- images/
 
 ## Screenshots
-- Desktop: _add screenshot here_
-- Mobile: _add screenshot here_
+
+### Desktop Screenshot
+
+Add desktop screenshot here.
+
+![Desktop Screenshot](images/desktop-screenshot.png)
+
+### Mobile Screenshot
+
+Add mobile screenshot here.
+
+![Mobile Screenshot](images/mobile-screenshot.png)
 
 ## Live Website
-_Add your GitHub Pages link here_
+
+GitHub Pages Link:
+
+Add your deployed website URL here.
+
+## How to Run
+
+1. Download the project.
+2. Open the folder in VS Code.
+3. Open index.html.
+4. Run using Live Server.
+
+## Author
+
+Bhaswanth
+
+Web Technologies Lab Task 2
+
+© ManaPlay Arena
